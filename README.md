@@ -61,11 +61,11 @@ six equally spaced circles.
 
 14.Finish the project by extrude it on the given mm.
 
-sketch:
+## sketch:
 
 <img width="787" height="763" alt="image" src="https://github.com/user-attachments/assets/e70cc3db-8497-41bb-a0f4-e83e0669aec7" />
 
-output:
+## output:
 
 <img width="751" height="518" alt="image" src="https://github.com/user-attachments/assets/a8fbbbda-9043-463b-ad8b-3beb76fdc620" />
 
